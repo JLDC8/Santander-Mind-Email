@@ -1,0 +1,5 @@
+{
+  "name": "Santander Mind Email Manager",
+  "description": "A drag-and-drop interface to organize Outlook emails by topics and tasks.",
+  "requestFramePermissions": []
+}
